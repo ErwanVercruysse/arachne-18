@@ -65,14 +65,14 @@ def controller(net_path):
     """Factory for evaluate(controller=...): the gait plus the network, fed with emulated sensors."""
     import math, mujoco
     from terrain_adapt import SimIMU
-    from rl_env import POLICY, RESIDUAL, JOINTS
+    from rl_env import POLICY, RESIDUAL, JOINTS, SMOOTH
     sys.path.insert(0, str(ROOT/'tools')); from terrain_gait import TerrainGait
     def factory(m, d, rng):
         net = Numpy(net_path) if net_path else None
         jid = [m.joint(j).id for j in JOINTS]; qadr = m.jnt_qposadr[jid]; dadr = m.jnt_dofadr[jid]
         low, high = m.jnt_range[jid, 0], m.jnt_range[jid, 1]
         g = TerrainGait(POLICY['parameters'], low, high, **POLICY['adaptation']); imu = SimIMU(rng)
-        st = dict(prev=np.zeros(18), k=0, out=None)
+        st = dict(prev=np.zeros(18), k=0, out=None, af=np.zeros(18))
         def act(d, command, t):
             if st['k'] % 2 == 0:                                       # network at 50 Hz, like on the robot
                 grav, gyro, acc = imu.read(d, .02)
@@ -83,7 +83,8 @@ def controller(net_path):
                     o = np.concatenate([grav, gyro*.25, (d.qpos[qadr] - g.sm[0])*4, d.qvel[dadr]*.05, st['prev'],
                                         np.asarray(command)*[7, 7, 3], [math.sin(ph), math.cos(ph)]])
                     a = net(np.clip(o, -10, 10)); st['prev'] = a
-                    st['out'] = np.clip(base + RESIDUAL*a, low, high)
+                    st['af'] = st['af'] + SMOOTH*(a - st['af'])
+                    st['out'] = np.clip(base + RESIDUAL*st['af'], low, high)
             st['k'] += 1
             return st['out']
         return act

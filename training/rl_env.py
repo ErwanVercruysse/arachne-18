@@ -25,6 +25,7 @@ JOINTS = [f'L{l}_{p}' for l in range(1, 7) for p in ('yaw', 'hip', 'knee')]
 POLICY = json.loads((ROOT/'training/policies/terrain_dr.json').read_text())
 BAM = json.loads((ROOT/'simulation/bam_sts3215_12v_measured_m6.json').read_text())
 DT, SUB, RESIDUAL = .02, 10, .25
+SMOOTH = .5                     # residual low-pass per 20 ms step (same on the robot)
 TERRAINS = [{'kind': 'flat'}, {'kind': 'bumps', 'amplitude_m': .006, 'wavelength_m': [.1, .22]},
             {'kind': 'terraces', 'amplitude_m': .008}, {'kind': 'slope', 'slope_deg': 6.},
             {'kind': 'cobbles', 'height_m': .004, 'dome_m': .004, 'joint_depth_m': .008},
@@ -88,7 +89,7 @@ class ArachneEnv(gym.Env):
         d.qpos[2] += .005; mujoco.mj_forward(m, d)
         d.ctrl[self.act] = q0
         for _ in range(100): mujoco.mj_step(m, d)                       # settle 0.2 s
-        self.t = 0.; self.prev_a = np.zeros(18); self.queue = [np.zeros(18)]*2
+        self.t = 0.; self.prev_a = np.zeros(18); self.queue = [np.zeros(18)]*2; self.a_f = np.zeros(18)
         self.cmd = self._command(); self.next_cmd = r.uniform(3, 6)
         self.pushes = [(r.uniform(1.5, self.episode_s), r.uniform(.1, .2), r.uniform(8, 25), r.uniform(0, 2*math.pi))
                        for _ in range(int(r.integers(0, 4)))] if R else []
@@ -126,7 +127,8 @@ class ArachneEnv(gym.Env):
         a = np.clip(np.asarray(action, float), -1, 1)
         self.queue.append(a); a_applied = self.queue[-1 - self.latency]; self.queue = self.queue[-3:]
         base = self.g.step(self.cmd, self.grav, self.gyro, DT)
-        target = np.clip(base + RESIDUAL*a_applied, self.low, self.high)
+        self.a_f = self.a_f + SMOOTH*(a_applied - self.a_f)
+        target = np.clip(base + RESIDUAL*self.a_f, self.low, self.high)
         d.ctrl[self.act] = target
         d.xfrc_applied[self.body, :3] = 0
         for t0, dur, f, ang in self.pushes:
@@ -139,8 +141,8 @@ class ArachneEnv(gym.Env):
         tilt = math.acos(max(-1., min(1., Rm[2, 2])))
         rew = (1.0*math.exp(-((v[0] - self.cmd[0])**2 + (v[1] - self.cmd[1])**2)/.0016)
                + .5*math.exp(-(wz - self.cmd[2])**2/.09)
-               - 3.*tilt**2 - .2*float(d.qvel[3]**2 + d.qvel[4]**2)*.1 - .5*v[2]**2
-               - .02*float(np.sum((a - self.prev_a)**2)) - .01*float(np.sum(a**2)) + .2)
+               - 20.*tilt**2 - .1*float(d.qvel[3]**2 + d.qvel[4]**2) - 2.*v[2]**2
+               - .1*float(np.sum((a - self.prev_a)**2)) - .02*float(np.sum(a**2)) + .2)
         self.prev_a = a
         fell = tilt > math.radians(35)
         if not fell:
