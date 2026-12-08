@@ -24,17 +24,11 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
-      - name: Assemble the static video page
+      - name: Assemble the static page
         run: |
           mkdir -p _site/assets
           cp -R site/. _site/
-          cp assets/cad-overview.png _site/assets/
-          cp assets/arachne-learned-omni.mp4 assets/arachne-learned-omni.jpg _site/assets/
-          cp assets/arachne-training-army.mp4 assets/arachne-training-army.jpg _site/assets/
-          cp assets/arachne-jump.mp4 assets/arachne-jump.jpg _site/assets/
-          cp assets/arachne-faster-stride.mp4 assets/arachne-faster-stride.jpg _site/assets/
-          cp assets/arachne-long-stride.mp4 assets/arachne-long-stride.jpg _site/assets/
-          cp assets/arachne-terrain-*.mp4 assets/arachne-terrain-*.jpg _site/assets/
+          cp assets/cad-overview.png assets/cad-internals.png assets/cad-top.png assets/cad-leg-top.png assets/mujoco-grounded.gif _site/assets/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

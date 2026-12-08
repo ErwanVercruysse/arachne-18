@@ -24,5 +24,5 @@ for p in (ROOT/'simulation/meshes').glob('*.stl'):
 with zipfile.ZipFile(ROOT/'print/ARACHNE_18_v4_print_pack.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in sorted((ROOT/'print/stl').glob('*.stl')):z.write(p,'print/stl/'+p.name)
  for rel in ('print/print_bom.csv','docs/build-guide.md','docs/hardware-bom.csv','assets/cad-horn-detail.png'):z.write(ROOT/rel,rel)
- z.writestr('START_HERE.txt','ARACHNE 18 v4 print pack\n\nRead docs/build-guide.md. Oriented millimetre STL files are in print/stl/.\nPrint quantities: print/print_bom.csv. Hardware: docs/hardware-bom.csv.\nReslice for the H2D; prototype one leg before printing the remaining five.\nProject: https://github.com/Tom-Michiels/arachne-18\n')
+ z.writestr('START_HERE.txt','ARACHNE 18 v4 print pack\n\nRead docs/build-guide.md. Oriented millimetre STL files are in print/stl/.\nPrint quantities: print/print_bom.csv. Hardware: docs/hardware-bom.csv.\nReslice for the H2D; prototype one leg before printing the remaining five.\nProject: https://github.com/ErwanVercruysse/arachne-18\n')
 print('Published v4 CAD, print pack and validation reports.')

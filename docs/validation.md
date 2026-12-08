@@ -30,4 +30,4 @@ The leg horn-bearing test samples material under all four screws on both faces o
 
 Motion checks are discrete samples and selected installation paths. They are not exhaustive continuous collision proofs across all 18 joint combinations. The current simulation uses approximate collision shapes and nominal mass distributions; standing does not validate walking, jumping, thermal limits or structural strength.
 
-No physical print, pull-out test, FEA, fatigue or impact test has been completed. Existing RL metrics and videos belong to earlier geometry. Historical v3 evidence is isolated under `validation/legacy-v3/` and is not used to claim current performance.
+No physical print, pull-out test, FEA, fatigue or impact test has been completed. Existing RL metrics and videos belong to earlier geometry. The old v3 reports were removed; they remain in Git history (commit `9a6ca7c`).

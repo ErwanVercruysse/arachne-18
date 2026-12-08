@@ -40,7 +40,7 @@
   "population": 16,
   "episodes_per_generation": 4,
   "start": "training/policies/omni.json",
-  "robot": "v4 (Tom Michiels, merged)",
+  "robot": "v4",
   "held_out": {
     "episodes": 24,
     "seconds": 8,

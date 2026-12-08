@@ -3,7 +3,7 @@
 Clone the public repository; all current model assets are ordinary Git files:
 
 ```sh
-git clone https://github.com/Tom-Michiels/arachne-18.git
+git clone https://github.com/ErwanVercruysse/arachne-18.git
 cd arachne-18
 python3.12 -m venv .venv
 source .venv/bin/activate

@@ -17,7 +17,7 @@ Everything below is measured in simulation. **None of it has been tried on the h
 
 Since the first version three things changed, all in simulation:
 
-- **v4 robot**: Tom Michiels' v4 parts (one-piece links, 62 mm coxa, TPU shoe) and their MuJoCo model are merged;
+- **v4 robot**: The v4 parts (one-piece links, 62 mm coxa, TPU shoe) and their MuJoCo model are merged;
   the policy's leg geometry comes from `simulation/joint_map.json`.
 - **Measured servo model**: `simulation/bam_sts3215_12v_measured_m6.json`, fitted to the pendulum recordings of one
   of the robot's own servos (6.8° error on held-out recordings against 11.6° for the datasheet model; see

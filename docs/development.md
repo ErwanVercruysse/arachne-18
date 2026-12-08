@@ -52,7 +52,7 @@ After all CAD reports and `build/v4/slicer_audit.json` exist:
 python src/package_v4.py
 ```
 
-This replaces the canonical `cad/` and `print/` generated files, copies reports and builds the print ZIP. It removes obsolete current-release print/mesh files. Review the diff before committing. Historical v3 reports are explicitly separated in `validation/legacy-v3/`.
+This replaces the canonical `cad/` and `print/` generated files, copies reports and builds the print ZIP. It removes obsolete current-release print/mesh files. Review the diff before committing.
 
 ## Onshape maintenance
 

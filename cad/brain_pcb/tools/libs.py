@@ -8,7 +8,8 @@ import design
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRJ = os.path.dirname(HERE)
 FPDIR = '/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/'
-DS = '/private/tmp/claude-501/-Users-kobevanrobaeys/ffe61f2e-0a2d-46e1-960b-bb56e4225525/scratchpad/ds/cm5io/'
+# Folder with the Raspberry Pi CM5IO KiCad library (CM5IO.pretty, CM5IO.3dshapes)
+DS = os.environ.get('CM5IO_LIB', os.path.join(PRJ, 'ref', 'cm5io')) + '/'
 LIB = 'arachne'
 
 

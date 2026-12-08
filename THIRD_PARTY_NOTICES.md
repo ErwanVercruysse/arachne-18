@@ -25,4 +25,4 @@ These products and their trademarks belong to their respective owners. Their use
 
 ## Project and artwork
 
-No project-wide license has been selected by the owner. Inclusion on GitHub is not itself an open-source license grant. The BAM material retains the separate license above. Image provenance and the generation prompts are documented in [media.md](docs/media.md).
+No project-wide license has been selected yet. Inclusion on GitHub is not itself an open-source license grant. The BAM material retains the separate license above.
