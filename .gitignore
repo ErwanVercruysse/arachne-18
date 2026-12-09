@@ -15,7 +15,6 @@ simulation/*_run.json
 /training/results/early_scan.json
 /training/results/*.mp4
 /training/results/*.npz
-/assets/*.npz
 /training/results/*_frame.png
 /training/results/army_preview*
 

@@ -38,7 +38,7 @@ The canopy intentionally remains one removable piece. Its curved roof and intern
 
 The 7 mm pilot depth provides screw-tip clearance beyond the 5.7 mm insert. Screws must clamp the part before bottoming. Tighten plastic interfaces gently; load capacity has not been physically measured.
 
-![V4 knee horn and recessed outside screws](../assets/cad-horn-detail.png)
+![V4 knee horn and recessed outside screws](images/cad-horn-detail.png)
 
 ## Assemble one leg
 

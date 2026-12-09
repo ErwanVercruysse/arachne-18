@@ -1,6 +1,6 @@
 {
  "status": "MEASURED_12V_PENDULUM_FIT",
- "data": "bam_data/identify/raw: 80 recordings, 2026-09-27, one STS3215 12 V on a pendulum rig through the ESP32-C3 bridge",
+ "data": "simulation/bam_data/identify/raw: 80 recordings, 2026-09-27, one STS3215 12 V on a pendulum rig through the ESP32-C3 bridge",
  "rig": {
   "arm_mass_kg": 0.0524,
   "length_m": 0.22,

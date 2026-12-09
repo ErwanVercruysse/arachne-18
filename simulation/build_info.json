@@ -8,7 +8,7 @@
   },
   "bam_source": "https://github.com/Rhoban/bam",
   "bam_params_commit": "e9a619d56da5236206f4de6ceec2c1ee1b497b5c",
-  "cad_source": "Parametric CadQuery v4 assembly; src/build_v4.py",
+  "cad_source": "Parametric CadQuery v4 assembly; cad/src/build_v4.py",
   "units": "m, kg, s, rad, N, Nm",
   "revision": "v4"
 }

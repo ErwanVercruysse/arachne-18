@@ -2,7 +2,7 @@
 
 ## Better Actuator Models
 
-[BAM](https://github.com/Rhoban/bam) is developed by Rhoban and distributed under Apache-2.0. This repository includes an original STS3215 7.4 V M6 parameter snapshot and a modified 12 V approximation. The modification fits effective torque/speed coefficients to Feetech's 12 V datasheet; it is not an upstream identified 12 V model. See [the model notes](docs/bam-model.md) and the [included license](licenses/BAM_APACHE_2.0.txt).
+[BAM](https://github.com/Rhoban/bam) is developed by Rhoban and distributed under Apache-2.0. This repository includes an original STS3215 7.4 V M6 parameter snapshot and a modified 12 V approximation. The modification fits effective torque/speed coefficients to Feetech's 12 V datasheet; it is not an upstream identified 12 V model. See [the model notes](docs/bam-model.md) and the [included license](docs/licenses/BAM_APACHE_2.0.txt).
 
 Upstream parameter snapshot: `e9a619d56da5236206f4de6ceec2c1ee1b497b5c`. Installed runtime: `better-actuator-models==1.0.2` from PyPI.
 

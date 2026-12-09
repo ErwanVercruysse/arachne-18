@@ -1,29 +1,28 @@
 # ARACHNE-18
 
-A six-legged walking robot: 18 Feetech STS3215 servos (three per leg), 3D-printed parts, a Raspberry Pi 4 and our own ESP32-S3 controller board.
+A six-legged walking robot: 18 Feetech STS3215 servos (three per leg), 3D-printed parts and a Raspberry Pi 4. The servos run from our own CNC-milled board (Rev4) with an ESP32-S3 mini dev board, connected to the Pi over USB.
 
-![ARACHNE-18 v4, rendered from the CAD](assets/cad-overview.png)
+![ARACHNE-18 v4, rendered from the CAD](docs/images/cad-overview.png)
 
 ## Where we are
 
-- **Done:** the chassis and six v4 legs are printed and built, and all 18 servos are wired and calibrated.
+- **Done:** the chassis and six v4 legs are printed and built, all 18 servos are wired and calibrated, and the Rev4 board is milled.
 - **Works on the robot:** scripted moves (stand, walk, spin, dance) and gamepad control.
-- **Not yet:** the top shell is not on, there is no camera, and our own controller board still has to be milled.
+- **Not yet:** the top shell is not on and there is no camera.
 - **Simulation only:** the self-walking and learned controllers have not run on the real robot yet.
 
 ## What's where
 
 | Folder | What's in it |
 |---|---|
-| [`cad/`](cad) | 3D model (STEP files) and the PCB designs: [`brain_mini`](cad/brain_mini) is the current board, [`brain_pcb`](cad/brain_pcb) the older CM5 version |
-| [`print/`](print) | STL files to print, and a [print pack](print/ARACHNE_18_v4_print_pack.zip) with everything in one zip |
+| [`print/`](print) | STL files to print |
+| [`cad/`](cad) | 3D model (STEP), the [electronics plate](cad/electronics_plate) (v6: Pi 4 with the Rev4 board stacked above it) |
 | [`tools/`](tools) | Code that runs on the robot |
 | [`firmware/`](firmware) | ESP32 firmware for the servo bus |
 | [`calibration/`](calibration) | Servo zero positions and joint limits |
 | [`simulation/`](simulation) | MuJoCo model of the robot |
 | [`training/`](training) | Training gaits in simulation |
-| [`bam_data/`](bam_data) | Servo measurements used for the simulation |
-| [`docs/`](docs) | Guides and details |
+| [`docs/`](docs) | Guides, pictures and the project web page |
 
 ## Start here
 

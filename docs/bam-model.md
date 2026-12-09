@@ -1,7 +1,7 @@
 # STS3215 12 V: measured BAM M6 model
 
 **The simulator now uses `simulation/bam_sts3215_12v_measured_m6.json`**, fitted to 80 pendulum recordings of one of
-the robot's own 12 V servos (`bam_data/identify/raw`, recorded 2026-09-27 through the ESP32-C3 bridge): a 52 g, 22 cm
+the robot's own 12 V servos (`simulation/bam_data/identify/raw`, recorded 2026-09-27 through the ESP32-C3 bridge): a 52 g, 22 cm
 arm with 38 / 173 / 263 / 383 g at the tip, position gains Kp 4 / 8 / 16 / 32, BAM's five test trajectories, about
 1 kHz sampling at 11.8-11.9 V. Details and numbers: [`simulation/bam_12v_measured_report.json`](../simulation/bam_12v_measured_report.json).
 

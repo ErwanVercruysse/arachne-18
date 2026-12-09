@@ -357,9 +357,9 @@
       <site name="imu" size="0.004" pos="0 0 0.078" />
       <camera name="follow" mode="trackcom" pos="0.65 -0.85 0.5" xyaxes="0.794 0.607 0 -0.24 0.32 0.916" />
       <inertial pos="-0.0001359806082 -6.072240062e-08 0.03244114199" mass="0.9661702469287098" fullinertia="0.002853235441 0.002784673935 0.003409356017 3.206102527e-09 1.428502686e-05 4.968615479e-09" />
-      <geom name="01_CHASSIS_visual" type="mesh" mesh="01_CHASSIS" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
-      <geom name="02_CONTROLLER_CARRIER_visual" type="mesh" mesh="02_CONTROLLER_CARRIER" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
-      <geom name="05_SHELL_visual" type="mesh" mesh="05_SHELL" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+      <geom name="01_CHASSIS_visual" type="mesh" mesh="01_CHASSIS" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
+      <geom name="02_CONTROLLER_CARRIER_visual" type="mesh" mesh="02_CONTROLLER_CARRIER" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
+      <geom name="05_SHELL_visual" type="mesh" mesh="05_SHELL" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
       <geom name="REF_3S_BATTERY_115x40x35_visual" type="mesh" mesh="REF_3S_BATTERY_115x40x35" rgba="0.65 0.42 0.12 1" contype="0" conaffinity="0" group="2" />
       <geom name="REF_CONTROLLER_PCB_90x60_visual" type="mesh" mesh="REF_CONTROLLER_PCB_90x60" rgba="0.13 0.34 0.2 1" contype="0" conaffinity="0" group="2" />
       <geom name="REF_CONTROLLER_COMPONENTS_visual" type="mesh" mesh="REF_CONTROLLER_COMPONENTS" rgba="0.19 0.21 0.25 1" contype="0" conaffinity="0" group="2" />
@@ -375,16 +375,16 @@
       <geom name="BODY_cover_M3x10_-68_0_visual" type="mesh" mesh="BODY_cover_M3x10_-68_0" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_cover_insert_68_0_visual" type="mesh" mesh="BODY_cover_insert_68_0" rgba="0.73 0.52 0.19 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_cover_M3x10_68_0_visual" type="mesh" mesh="BODY_cover_M3x10_68_0" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
-      <geom name="BODY_PCB_standoff_-32_-24_visual" type="mesh" mesh="BODY_PCB_standoff_-32_-24" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+      <geom name="BODY_PCB_standoff_-32_-24_visual" type="mesh" mesh="BODY_PCB_standoff_-32_-24" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_insert_-32_-24_visual" type="mesh" mesh="BODY_PCB_insert_-32_-24" rgba="0.73 0.52 0.19 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_M3x12_-32_-24_visual" type="mesh" mesh="BODY_PCB_M3x12_-32_-24" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
-      <geom name="BODY_PCB_standoff_-32_24_visual" type="mesh" mesh="BODY_PCB_standoff_-32_24" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+      <geom name="BODY_PCB_standoff_-32_24_visual" type="mesh" mesh="BODY_PCB_standoff_-32_24" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_insert_-32_24_visual" type="mesh" mesh="BODY_PCB_insert_-32_24" rgba="0.73 0.52 0.19 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_M3x12_-32_24_visual" type="mesh" mesh="BODY_PCB_M3x12_-32_24" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
-      <geom name="BODY_PCB_standoff_32_-24_visual" type="mesh" mesh="BODY_PCB_standoff_32_-24" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+      <geom name="BODY_PCB_standoff_32_-24_visual" type="mesh" mesh="BODY_PCB_standoff_32_-24" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_insert_32_-24_visual" type="mesh" mesh="BODY_PCB_insert_32_-24" rgba="0.73 0.52 0.19 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_M3x12_32_-24_visual" type="mesh" mesh="BODY_PCB_M3x12_32_-24" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
-      <geom name="BODY_PCB_standoff_32_24_visual" type="mesh" mesh="BODY_PCB_standoff_32_24" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+      <geom name="BODY_PCB_standoff_32_24_visual" type="mesh" mesh="BODY_PCB_standoff_32_24" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_insert_32_24_visual" type="mesh" mesh="BODY_PCB_insert_32_24" rgba="0.73 0.52 0.19 1" contype="0" conaffinity="0" group="2" />
       <geom name="BODY_PCB_M3x12_32_24_visual" type="mesh" mesh="BODY_PCB_M3x12_32_24" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
       <geom name="L1_YAW_STS3215_visual" type="mesh" mesh="L1_YAW_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
@@ -428,7 +428,7 @@
       <body name="L1_COXA" pos="0.06081118318 0.06081118318 0">
         <joint name="L1_yaw" type="hinge" axis="0 0 1" range="-1.047197551 0.6108652382" />
         <inertial pos="0.02655403721 0.02730305716 -0.005444623614" mass="0.08897141017027013" fullinertia="3.658507226e-05 3.683547377e-05 4.687266478e-05 -1.404447396e-05 3.331423364e-06 3.43116159e-06" />
-        <geom name="L1_coxa_visual" type="mesh" mesh="L1_coxa" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+        <geom name="L1_coxa_visual" type="mesh" mesh="L1_coxa" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
         <geom name="L1_HIP_STS3215_visual" type="mesh" mesh="L1_HIP_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
         <geom name="L1_yaw_horn_-1_visual" type="mesh" mesh="L1_yaw_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
         <geom name="L1_yaw_M3x6_-1_1_visual" type="mesh" mesh="L1_yaw_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -448,7 +448,7 @@
         <body name="L1_FEMUR" pos="0.04384062043 0.04384062043 -0.00695">
           <joint name="L1_hip" type="hinge" axis="0.7071067812 -0.7071067812 0" range="-0.872664626 0.436332313" />
           <inertial pos="0.03356126078 0.03429075375 0.01641027604" mass="0.09043082366940378" fullinertia="4.691761936e-05 4.683671899e-05 6.771081465e-05 -1.81484781e-05 -1.231903318e-05 -1.240936339e-05" />
-          <geom name="L1_femur_visual" type="mesh" mesh="L1_femur" rgba="0.82 0.46 0.21 1" contype="0" conaffinity="0" group="2" />
+          <geom name="L1_femur_visual" type="mesh" mesh="L1_femur" rgba="0.4 0.42 0.44 1" contype="0" conaffinity="0" group="2" />
           <geom name="L1_KNEE_STS3215_visual" type="mesh" mesh="L1_KNEE_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
           <geom name="L1_hip_horn_-1_visual" type="mesh" mesh="L1_hip_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
           <geom name="L1_hip_M3x6_-1_1_visual" type="mesh" mesh="L1_hip_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -468,7 +468,7 @@
           <body name="L1_TIBIA" pos="0.0518281159 0.0518281159 0.02667757118">
             <joint name="L1_knee" type="hinge" axis="0.7071067812 -0.7071067812 0" range="-0.3490658504 1.745329252" />
             <inertial pos="0.01162601606 0.01160918541 -0.04709358444" mass="0.04845751126608069" fullinertia="6.880872962e-05 6.879032429e-05 1.66248218e-05 8.475152223e-07 1.284977191e-05 1.288428433e-05" />
-            <geom name="L1_tibia_visual" type="mesh" mesh="L1_tibia" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+            <geom name="L1_tibia_visual" type="mesh" mesh="L1_tibia" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
             <geom name="L1_foot_visual" type="mesh" mesh="L1_foot" rgba="0.1 0.12 0.14 1" contype="0" conaffinity="0" group="2" />
             <geom name="L1_knee_horn_-1_visual" type="mesh" mesh="L1_knee_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
             <geom name="L1_knee_M3x6_-1_1_visual" type="mesh" mesh="L1_knee_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -491,7 +491,7 @@
       <body name="L2_COXA" pos="5.265981236e-18 0.086 0">
         <joint name="L2_yaw" type="hinge" axis="0 0 1" range="-0.6108652382 0.6108652382" />
         <inertial pos="-0.0005296370843 0.03808271664 -0.005444623614" mass="0.08897141017027013" fullinertia="5.075474698e-05 2.266579905e-05 4.687266478e-05 -1.252007553e-07 -7.052557591e-08 4.78186968e-06" />
-        <geom name="L2_coxa_visual" type="mesh" mesh="L2_coxa" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+        <geom name="L2_coxa_visual" type="mesh" mesh="L2_coxa" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
         <geom name="L2_HIP_STS3215_visual" type="mesh" mesh="L2_HIP_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
         <geom name="L2_yaw_horn_-1_visual" type="mesh" mesh="L2_yaw_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
         <geom name="L2_yaw_M3x6_-1_1_visual" type="mesh" mesh="L2_yaw_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -511,7 +511,7 @@
         <body name="L2_FEMUR" pos="3.796405077e-18 0.062 -0.00695">
           <joint name="L2_hip" type="hinge" axis="1 -6.123233996e-17 0" range="-0.872664626 0.436332313" />
           <inertial pos="-0.0005158294237 0.0479786196 0.01641027604" mass="0.09043082366940386" fullinertia="6.502564728e-05 2.872869108e-05 6.771081465e-05 4.045018611e-08 6.387309914e-08 -1.74856169e-05" />
-          <geom name="L2_femur_visual" type="mesh" mesh="L2_femur" rgba="0.82 0.46 0.21 1" contype="0" conaffinity="0" group="2" />
+          <geom name="L2_femur_visual" type="mesh" mesh="L2_femur" rgba="0.4 0.42 0.44 1" contype="0" conaffinity="0" group="2" />
           <geom name="L2_KNEE_STS3215_visual" type="mesh" mesh="L2_KNEE_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
           <geom name="L2_hip_horn_-1_visual" type="mesh" mesh="L2_hip_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
           <geom name="L2_hip_M3x6_-1_1_visual" type="mesh" mesh="L2_hip_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -531,7 +531,7 @@
           <body name="L2_TIBIA" pos="4.488087085e-18 0.07329602442 0.02667757118">
             <joint name="L2_knee" type="hinge" axis="1 -6.123233996e-17 0" range="-0.3490658504 1.745329252" />
             <inertial pos="1.190106488e-05 0.01642976852 -0.04709358444" mass="0.0484575112660807" fullinertia="6.795201174e-05 6.964704218e-05 1.66248218e-05 9.202666612e-09 -2.440396957e-08 1.819672567e-05" />
-            <geom name="L2_tibia_visual" type="mesh" mesh="L2_tibia" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+            <geom name="L2_tibia_visual" type="mesh" mesh="L2_tibia" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
             <geom name="L2_foot_visual" type="mesh" mesh="L2_foot" rgba="0.1 0.12 0.14 1" contype="0" conaffinity="0" group="2" />
             <geom name="L2_knee_horn_-1_visual" type="mesh" mesh="L2_knee_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
             <geom name="L2_knee_M3x6_-1_1_visual" type="mesh" mesh="L2_knee_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -554,7 +554,7 @@
       <body name="L3_COXA" pos="-0.06081118318 0.06081118318 0">
         <joint name="L3_yaw" type="hinge" axis="0 0 1" range="-0.6108652382 1.047197551" />
         <inertial pos="-0.02730305716 0.02655403721 -0.005444623614" mass="0.08897141017027013" fullinertia="3.683547377e-05 3.658507226e-05 4.687266478e-05 1.404447396e-05 -3.43116159e-06 3.331423364e-06" />
-        <geom name="L3_coxa_visual" type="mesh" mesh="L3_coxa" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+        <geom name="L3_coxa_visual" type="mesh" mesh="L3_coxa" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
         <geom name="L3_HIP_STS3215_visual" type="mesh" mesh="L3_HIP_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
         <geom name="L3_yaw_horn_-1_visual" type="mesh" mesh="L3_yaw_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
         <geom name="L3_yaw_M3x6_-1_1_visual" type="mesh" mesh="L3_yaw_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -574,7 +574,7 @@
         <body name="L3_FEMUR" pos="-0.04384062043 0.04384062043 -0.00695">
           <joint name="L3_hip" type="hinge" axis="0.7071067812 0.7071067812 0" range="-0.872664626 0.436332313" />
           <inertial pos="-0.03429075375 0.03356126078 0.01641027604" mass="0.09043082366940378" fullinertia="4.683671899e-05 4.691761936e-05 6.771081465e-05 1.81484781e-05 1.240936339e-05 -1.231903318e-05" />
-          <geom name="L3_femur_visual" type="mesh" mesh="L3_femur" rgba="0.82 0.46 0.21 1" contype="0" conaffinity="0" group="2" />
+          <geom name="L3_femur_visual" type="mesh" mesh="L3_femur" rgba="0.4 0.42 0.44 1" contype="0" conaffinity="0" group="2" />
           <geom name="L3_KNEE_STS3215_visual" type="mesh" mesh="L3_KNEE_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
           <geom name="L3_hip_horn_-1_visual" type="mesh" mesh="L3_hip_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
           <geom name="L3_hip_M3x6_-1_1_visual" type="mesh" mesh="L3_hip_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -594,7 +594,7 @@
           <body name="L3_TIBIA" pos="-0.0518281159 0.0518281159 0.02667757118">
             <joint name="L3_knee" type="hinge" axis="0.7071067812 0.7071067812 0" range="-0.3490658504 1.745329252" />
             <inertial pos="-0.01160918541 0.01162601606 -0.04709358444" mass="0.04845751126608069" fullinertia="6.879032429e-05 6.880872962e-05 1.66248218e-05 -8.475152223e-07 -1.288428433e-05 1.284977191e-05" />
-            <geom name="L3_tibia_visual" type="mesh" mesh="L3_tibia" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+            <geom name="L3_tibia_visual" type="mesh" mesh="L3_tibia" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
             <geom name="L3_foot_visual" type="mesh" mesh="L3_foot" rgba="0.1 0.12 0.14 1" contype="0" conaffinity="0" group="2" />
             <geom name="L3_knee_horn_-1_visual" type="mesh" mesh="L3_knee_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
             <geom name="L3_knee_M3x6_-1_1_visual" type="mesh" mesh="L3_knee_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -617,7 +617,7 @@
       <body name="L4_COXA" pos="-0.06081118318 -0.06081118318 0">
         <joint name="L4_yaw" type="hinge" axis="0 0 1" range="-1.047197551 0.6108652382" />
         <inertial pos="-0.02655403721 -0.02730305716 -0.005444623614" mass="0.08897141017027015" fullinertia="3.658507226e-05 3.683547377e-05 4.687266478e-05 -1.404447396e-05 -3.331423364e-06 -3.43116159e-06" />
-        <geom name="L4_coxa_visual" type="mesh" mesh="L4_coxa" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+        <geom name="L4_coxa_visual" type="mesh" mesh="L4_coxa" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
         <geom name="L4_HIP_STS3215_visual" type="mesh" mesh="L4_HIP_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
         <geom name="L4_yaw_horn_-1_visual" type="mesh" mesh="L4_yaw_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
         <geom name="L4_yaw_M3x6_-1_1_visual" type="mesh" mesh="L4_yaw_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -637,7 +637,7 @@
         <body name="L4_FEMUR" pos="-0.04384062043 -0.04384062043 -0.00695">
           <joint name="L4_hip" type="hinge" axis="-0.7071067812 0.7071067812 0" range="-0.872664626 0.436332313" />
           <inertial pos="-0.03356126078 -0.03429075375 0.01641027604" mass="0.09043082366940376" fullinertia="4.691761936e-05 4.683671899e-05 6.771081465e-05 -1.81484781e-05 1.231903318e-05 1.240936339e-05" />
-          <geom name="L4_femur_visual" type="mesh" mesh="L4_femur" rgba="0.82 0.46 0.21 1" contype="0" conaffinity="0" group="2" />
+          <geom name="L4_femur_visual" type="mesh" mesh="L4_femur" rgba="0.4 0.42 0.44 1" contype="0" conaffinity="0" group="2" />
           <geom name="L4_KNEE_STS3215_visual" type="mesh" mesh="L4_KNEE_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
           <geom name="L4_hip_horn_-1_visual" type="mesh" mesh="L4_hip_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
           <geom name="L4_hip_M3x6_-1_1_visual" type="mesh" mesh="L4_hip_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -657,7 +657,7 @@
           <body name="L4_TIBIA" pos="-0.0518281159 -0.0518281159 0.02667757118">
             <joint name="L4_knee" type="hinge" axis="-0.7071067812 0.7071067812 0" range="-0.3490658504 1.745329252" />
             <inertial pos="-0.01162601606 -0.01160918541 -0.04709358444" mass="0.0484575112660807" fullinertia="6.880872962e-05 6.879032429e-05 1.66248218e-05 8.475152223e-07 -1.284977191e-05 -1.288428433e-05" />
-            <geom name="L4_tibia_visual" type="mesh" mesh="L4_tibia" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+            <geom name="L4_tibia_visual" type="mesh" mesh="L4_tibia" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
             <geom name="L4_foot_visual" type="mesh" mesh="L4_foot" rgba="0.1 0.12 0.14 1" contype="0" conaffinity="0" group="2" />
             <geom name="L4_knee_horn_-1_visual" type="mesh" mesh="L4_knee_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
             <geom name="L4_knee_M3x6_-1_1_visual" type="mesh" mesh="L4_knee_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -680,7 +680,7 @@
       <body name="L5_COXA" pos="-1.579794371e-17 -0.086 0">
         <joint name="L5_yaw" type="hinge" axis="0 0 1" range="-0.6108652382 0.6108652382" />
         <inertial pos="0.0005296370843 -0.03808271664 -0.005444623614" mass="0.08897141017027013" fullinertia="5.075474698e-05 2.266579905e-05 4.687266478e-05 -1.252007553e-07 7.052557591e-08 -4.78186968e-06" />
-        <geom name="L5_coxa_visual" type="mesh" mesh="L5_coxa" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+        <geom name="L5_coxa_visual" type="mesh" mesh="L5_coxa" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
         <geom name="L5_HIP_STS3215_visual" type="mesh" mesh="L5_HIP_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
         <geom name="L5_yaw_horn_-1_visual" type="mesh" mesh="L5_yaw_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
         <geom name="L5_yaw_M3x6_-1_1_visual" type="mesh" mesh="L5_yaw_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -700,7 +700,7 @@
         <body name="L5_FEMUR" pos="-1.138921523e-17 -0.062 -0.00695">
           <joint name="L5_hip" type="hinge" axis="-1 1.836970199e-16 0" range="-0.872664626 0.436332313" />
           <inertial pos="0.0005158294237 -0.0479786196 0.01641027604" mass="0.09043082366940385" fullinertia="6.502564728e-05 2.872869108e-05 6.771081465e-05 4.045018611e-08 -6.387309914e-08 1.74856169e-05" />
-          <geom name="L5_femur_visual" type="mesh" mesh="L5_femur" rgba="0.82 0.46 0.21 1" contype="0" conaffinity="0" group="2" />
+          <geom name="L5_femur_visual" type="mesh" mesh="L5_femur" rgba="0.4 0.42 0.44 1" contype="0" conaffinity="0" group="2" />
           <geom name="L5_KNEE_STS3215_visual" type="mesh" mesh="L5_KNEE_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
           <geom name="L5_hip_horn_-1_visual" type="mesh" mesh="L5_hip_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
           <geom name="L5_hip_M3x6_-1_1_visual" type="mesh" mesh="L5_hip_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -720,7 +720,7 @@
           <body name="L5_TIBIA" pos="-1.346426125e-17 -0.07329602442 0.02667757118">
             <joint name="L5_knee" type="hinge" axis="-1 1.836970199e-16 0" range="-0.3490658504 1.745329252" />
             <inertial pos="-1.190106488e-05 -0.01642976852 -0.04709358444" mass="0.04845751126608069" fullinertia="6.795201174e-05 6.964704218e-05 1.66248218e-05 9.202666612e-09 2.440396957e-08 -1.819672567e-05" />
-            <geom name="L5_tibia_visual" type="mesh" mesh="L5_tibia" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+            <geom name="L5_tibia_visual" type="mesh" mesh="L5_tibia" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
             <geom name="L5_foot_visual" type="mesh" mesh="L5_foot" rgba="0.1 0.12 0.14 1" contype="0" conaffinity="0" group="2" />
             <geom name="L5_knee_horn_-1_visual" type="mesh" mesh="L5_knee_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
             <geom name="L5_knee_M3x6_-1_1_visual" type="mesh" mesh="L5_knee_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -743,7 +743,7 @@
       <body name="L6_COXA" pos="0.06081118318 -0.06081118318 0">
         <joint name="L6_yaw" type="hinge" axis="0 0 1" range="-0.6108652382 1.047197551" />
         <inertial pos="0.02730305716 -0.02655403721 -0.005444623614" mass="0.08897141017027012" fullinertia="3.683547377e-05 3.658507226e-05 4.687266478e-05 1.404447396e-05 3.43116159e-06 -3.331423364e-06" />
-        <geom name="L6_coxa_visual" type="mesh" mesh="L6_coxa" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+        <geom name="L6_coxa_visual" type="mesh" mesh="L6_coxa" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
         <geom name="L6_HIP_STS3215_visual" type="mesh" mesh="L6_HIP_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
         <geom name="L6_yaw_horn_-1_visual" type="mesh" mesh="L6_yaw_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
         <geom name="L6_yaw_M3x6_-1_1_visual" type="mesh" mesh="L6_yaw_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -763,7 +763,7 @@
         <body name="L6_FEMUR" pos="0.04384062043 -0.04384062043 -0.00695">
           <joint name="L6_hip" type="hinge" axis="-0.7071067812 -0.7071067812 0" range="-0.872664626 0.436332313" />
           <inertial pos="0.03429075375 -0.03356126078 0.01641027604" mass="0.09043082366940378" fullinertia="4.683671899e-05 4.691761936e-05 6.771081465e-05 1.81484781e-05 -1.240936339e-05 1.231903318e-05" />
-          <geom name="L6_femur_visual" type="mesh" mesh="L6_femur" rgba="0.82 0.46 0.21 1" contype="0" conaffinity="0" group="2" />
+          <geom name="L6_femur_visual" type="mesh" mesh="L6_femur" rgba="0.4 0.42 0.44 1" contype="0" conaffinity="0" group="2" />
           <geom name="L6_KNEE_STS3215_visual" type="mesh" mesh="L6_KNEE_STS3215" rgba="0.16 0.18 0.2 1" contype="0" conaffinity="0" group="2" />
           <geom name="L6_hip_horn_-1_visual" type="mesh" mesh="L6_hip_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
           <geom name="L6_hip_M3x6_-1_1_visual" type="mesh" mesh="L6_hip_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
@@ -783,7 +783,7 @@
           <body name="L6_TIBIA" pos="0.0518281159 -0.0518281159 0.02667757118">
             <joint name="L6_knee" type="hinge" axis="-0.7071067812 -0.7071067812 0" range="-0.3490658504 1.745329252" />
             <inertial pos="0.01160918541 -0.01162601606 -0.04709358444" mass="0.04845751126608068" fullinertia="6.879032429e-05 6.880872962e-05 1.66248218e-05 -8.475152223e-07 1.288428433e-05 -1.284977191e-05" />
-            <geom name="L6_tibia_visual" type="mesh" mesh="L6_tibia" rgba="0.13 0.46 0.44 1" contype="0" conaffinity="0" group="2" />
+            <geom name="L6_tibia_visual" type="mesh" mesh="L6_tibia" rgba="0.56 0.58 0.6 1" contype="0" conaffinity="0" group="2" />
             <geom name="L6_foot_visual" type="mesh" mesh="L6_foot" rgba="0.1 0.12 0.14 1" contype="0" conaffinity="0" group="2" />
             <geom name="L6_knee_horn_-1_visual" type="mesh" mesh="L6_knee_horn_-1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />
             <geom name="L6_knee_M3x6_-1_1_visual" type="mesh" mesh="L6_knee_M3x6_-1_1" rgba="0.68 0.71 0.74 1" contype="0" conaffinity="0" group="2" />

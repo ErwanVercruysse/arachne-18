@@ -24,6 +24,6 @@ The precise instance graph is in [onshape_mate_plan.json](../simulation/onshape_
 
 ## Editing and export
 
-The STEP import preserves solids and placement, not CadQuery feature history. Change the parametric source in `src/v4_*.py` and regenerate when modifying geometry. The assembled servo references simplify the exterior; the original vendor STEP is retained locally for mechanical fit checks.
+The STEP import preserves solids and placement, not CadQuery feature history. Change the parametric source in `cad/src/v4_*.py` and regenerate when modifying geometry. The assembled servo references simplify the exterior; the original vendor STEP is retained locally for mechanical fit checks.
 
 The MuJoCo model is generated from the same positioned CAD solids, rigid groups and joint frames. The floating base receives one global height adjustment to place the actual TPU shoes on the floor. See [development.md](development.md) for reproducible build and native mate commands.

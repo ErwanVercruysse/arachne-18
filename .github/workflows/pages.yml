@@ -3,7 +3,7 @@ name: Publish robot and locomotion archive
 on:
   push:
     branches: [main]
-    paths: ["site/**", "assets/arachne-*.mp4", "assets/arachne-*.jpg", "assets/cad-overview.png", ".github/workflows/pages.yml"]
+    paths: ["docs/site/**", "docs/images/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -27,8 +27,8 @@ jobs:
       - name: Assemble the static page
         run: |
           mkdir -p _site/assets
-          cp -R site/. _site/
-          cp assets/cad-overview.png assets/cad-internals.png assets/cad-top.png assets/cad-leg-top.png assets/mujoco-grounded.gif _site/assets/
+          cp -R docs/site/. _site/
+          cp docs/images/cad-overview.png docs/images/cad-internals.png docs/images/cad-top.png docs/images/cad-leg-top.png docs/images/mujoco-grounded.gif _site/assets/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

@@ -5,7 +5,7 @@
     python firmware/swing_logger.py --mass-g 60 --lift         # hang down, 0 -> 90 -> 0 deg
 
 Start with the arm hanging still: that position becomes the centre (0 rad).
-Output folder bam_data/swing/<date>_<mass>g/ holds:
+Output folder simulation/bam_data/swing/<date>_<mass>g/ holds:
   samples.csv   every sample: time, goal, position, speed, load, current, volts, temp
   swings.csv    one row per swing: time to reach, end error, peak load and current
   bam_log.json  the same samples in BAM log format (usable by bam.process / bam.fit)
@@ -39,7 +39,7 @@ def main():
     if args.between: args.deg = round((args.between[1]-args.between[0])*360/4096)
     port = args.port or sorted(glob.glob('/dev/cu.usbmodem*'))[0]
     stamp = datetime.datetime.now().strftime('%Y-%m-%d_%Hh%Mm%S')
-    out = ROOT/'bam_data'/'swing'/f'{stamp}_{args.mass_g:g}g_{mode}{args.deg}'
+    out = ROOT/'simulation'/'bam_data'/'swing'/f'{stamp}_{args.mass_g:g}g_{mode}{args.deg}'
     out.mkdir(parents=True, exist_ok=True)
 
     s = serial.Serial(port, 115200, timeout=.1)

@@ -245,7 +245,7 @@ def main():
     ap.add_argument('--only', nargs='+', choices=TRAJECTORIES, help='enkel deze bewegingen opnemen')
     ap.add_argument('--probe', action='store_true', help='eerst de vrije ruimte aftasten en de bewegingen daarbinnen schalen')
     ap.add_argument('--length', type=float, help='as tot gewicht, m')
-    ap.add_argument('--data', type=Path, default=HERE.parent/'bam_data'/'identify')
+    ap.add_argument('--data', type=Path, default=HERE/'bam_data'/'identify')
     ap.add_argument('--output', type=Path, default=HERE/'bam_sts3215_12v_measured_m6.json')
     ap.add_argument('--trials', type=int, default=3000)
     ap.add_argument('--dry-run', action='store_true', help='geen hardware; nep-servo om de pijplijn te testen')

@@ -52,7 +52,7 @@ Hang the arm still, then from the repo root:
 python firmware/swing_logger.py --mass-g 60 --seconds 30
 ```
 
-Everything is saved in `bam_data/swing/<date>_<mass>g/`: `samples.csv` (~1 kHz),
+Everything is saved in `simulation/bam_data/swing/<date>_<mass>g/`: `samples.csv` (~1 kHz),
 `swings.csv`, `bam_log.json` (BAM format), `summary.json` and `plot.png`.
 The firmware shifts the encoder zero in RAM so the start position reads 2048;
 a swing never crosses the 4095 → 0 wrap. A power cycle resets it.
