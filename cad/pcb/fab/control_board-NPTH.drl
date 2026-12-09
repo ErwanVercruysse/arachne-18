@@ -1,0 +1,15 @@
+M48
+; ARACHNE-18 control board, mounting holes (no copper)
+; FILE_FORMAT=4:3
+METRIC,TZ
+FMAT,2
+T1C3.200
+%
+G90
+G05
+T1
+X5.000Y95.000
+X75.000Y95.000
+X5.000Y5.000
+X75.000Y5.000
+M30

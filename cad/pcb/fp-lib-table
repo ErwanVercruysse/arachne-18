@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "control_board")(type "KiCad")(uri "${KIPRJMOD}/control_board.pretty")(options "")(descr "Footprints for this board"))
+)

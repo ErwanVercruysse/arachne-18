@@ -1,6 +1,6 @@
 # ARACHNE-18
 
-A six-legged walking robot: 18 Feetech STS3215 servos (three per leg), 3D-printed parts and a Raspberry Pi 4. The servos run from our own CNC-milled board (Rev4) with an ESP32-S3 mini dev board, connected to the Pi over USB.
+A six-legged walking robot: 18 Feetech STS3215 servos (three per leg), 3D-printed parts and a Raspberry Pi 4. The servos run from our own CNC-milled [control board](cad/pcb) with an ESP32-S3 SuperMini, connected to the Pi over USB.
 
 ![ARACHNE-18 v4, rendered from the CAD](docs/images/cad-overview.png)
 
@@ -16,7 +16,7 @@ A six-legged walking robot: 18 Feetech STS3215 servos (three per leg), 3D-printe
 | Folder | What's in it |
 |---|---|
 | [`print/`](print) | STL files to print |
-| [`cad/`](cad) | 3D model (STEP), the [electronics plate](cad/electronics_plate) (v6: Pi 4 with the Rev4 board stacked above it) |
+| [`cad/`](cad) | 3D model (STEP), the [control board](cad/pcb) and the [electronics plate](cad/electronics_plate) it sits on |
 | [`tools/`](tools) | Code that runs on the robot |
 | [`firmware/`](firmware) | ESP32 firmware for the servo bus |
 | [`calibration/`](calibration) | Servo zero positions and joint limits |

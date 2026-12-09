@@ -1,6 +1,6 @@
 # Electronics plate
 
-Acrylic plate that bolts onto the chassis. The Raspberry Pi 4 lies on the plate, and the Rev4 board (100 × 80 mm, four M3 holes on 90 × 70 mm) sits above it on 30 mm M3 spacers.
+Acrylic plate that bolts onto the chassis. The Raspberry Pi 4 lies on the plate, and the [control board](../pcb) (100 × 80 mm, four M3 holes on 90 × 70 mm) sits above it on 30 mm M3 spacers.
 
 - `electronics_plate_v6.dxf` / `.svg`: cut file
 - `electronics_plate_v6.lbrn2`: LightBurn project
